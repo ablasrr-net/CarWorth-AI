@@ -1,0 +1,37 @@
+[
+  {
+    "question": "Comment CarWorth estime-t-il le prix d'une voiture ?",
+    "answer": "CarWorth utilise un modèle d'apprentissage automatique entraîné sur des annonces de véhicules d'occasion. La marque, le modèle, l'année, le kilométrage, l'état, le carburant, la boîte de vitesses et la localisation peuvent influencer l'estimation.",
+    "keywords": ["estimation", "calcul", "prix", "algorithme", "modèle"]
+  },
+  {
+    "question": "Dans quelle devise le prix est-il affiché ?",
+    "answer": "Les estimations CarWorth sont exprimées en dirhams marocains (MAD).",
+    "keywords": ["devise", "mad", "dirham", "monnaie"]
+  },
+  {
+    "question": "L'estimation est-elle le prix de vente garanti ?",
+    "answer": "Non. Il s'agit d'une estimation indicative basée sur les données disponibles et les caractéristiques fournies. Le prix réel peut varier selon l'état mécanique, l'historique, les options, la négociation et l'évolution du marché.",
+    "keywords": ["garanti", "exact", "fiable", "garantie", "précision"]
+  },
+  {
+    "question": "Quels éléments influencent le plus la valeur d'un véhicule ?",
+    "answer": "L'année et le kilométrage ont généralement une influence importante. La marque, le modèle, l'état, la motorisation, la transmission, l'origine, la localisation et les équipements peuvent aussi compter.",
+    "keywords": ["facteurs", "influence", "valeur", "kilométrage", "année", "état"]
+  },
+  {
+    "question": "Pourquoi le kilométrage fait-il baisser le prix ?",
+    "answer": "Un kilométrage élevé peut indiquer davantage d'usure et de frais d'entretien potentiels. Son effet dépend toutefois du modèle, de l'entretien réalisé et de l'état réel du véhicule.",
+    "keywords": ["kilométrage", "usure", "entretien"]
+  },
+  {
+    "question": "CarWorth consulte-t-il les prix du marché en temps réel ?",
+    "answer": "L'assistant ne dispose pas d'un accès garanti aux annonces ou aux prix du marché en temps réel. Il ne faut donc pas présenter une comparaison comme une donnée actuelle sans source fournie.",
+    "keywords": ["marché", "temps réel", "annonces", "comparaison", "similaire"]
+  },
+  {
+    "question": "Comment obtenir une estimation plus pertinente ?",
+    "answer": "Renseignez des caractéristiques exactes et cohérentes, notamment l'année, le kilométrage, l'état, la marque et le modèle. La valeur estimée ne remplace pas une inspection du véhicule.",
+    "keywords": ["améliorer", "pertinente", "conseil", "données", "inspection"]
+  }
+]
